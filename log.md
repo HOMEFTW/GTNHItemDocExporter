@@ -1,5 +1,15 @@
 # 开发日志
 
+## 2026-11-30：v1.0.1 发布构建
+
+- README 的下载、安装和依赖说明更新为 GTNH `2.9.2` 的 `v1.0.1`。
+- JDK 25 完整构建和 9 项测试通过。核验 `gtnhitemdocexporter-1.0.1.jar` 内嵌版本与入口类；游戏内导出待实测。
+
+## 2026-11-30：升级 GTNH 2.9.2
+
+- Gradle 目标和本地清单版本均设为 `2.9.2`。NEI 使用 `2.8.176-GTNH`，确认 `ItemList.loadFinished` 和 `ItemList.items` 仍可用；CraftTweaker 保持 `3.4.8`。
+- JDK 25 的 `gradlew.bat build` 通过，包含格式检查和 9 项单元测试。尚未启动客户端验证实际导出。
+
 ## 2026-09-24：升级 GTNH 2.9.0-beta-3
 - 在已有未提交 beta1 迁移基础上，将 `dependencies.gradle` 和 `elytra.manifest.version` 同步为 beta3；保留原有工具链、镜像与用户修改。
 - manifest 对应 NEI `2.8.130-GTNH`、CraftTweaker `3.4.8`，导出结构与业务逻辑不变。

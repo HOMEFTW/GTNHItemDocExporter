@@ -1,7 +1,7 @@
 # TODO
 
 ## 当前计划
-- [ ] 在 GTNH 2.9.0-beta-3 客户端验证自动/手动导出，检查三类索引和失败数。
+- [ ] 在 GTNH 2.9.2 客户端验证自动/手动导出，检查三类索引和失败数。
 - [ ] 改进英文名解析，降低 `englishName` 回退为 `item.*` / `tile.*` 的比例。
 - [ ] 改进流体英文名解析，避免 `englishName` 全部回退为 `fluid.*.name`。
 - [ ] 确认 `AWWayofTime:fluidSigil:0` 中文名为空是否来自原模组显示名。

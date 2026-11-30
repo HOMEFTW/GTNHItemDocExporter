@@ -2,12 +2,12 @@
 
 ## 基本信息
 - Mod Name: GTNHItemDocExporter
-- Version: 1.0.0
+- Version: 1.0.1
 - Mod ID: gtnhitemdocexporter
 - Package: com.andgatech.gtnhitemdocexporter
-- Target: MC 1.7.10 + GTNH 2.9.0-beta-3
+- Target: MC 1.7.10 + GTNH 2.9.2
 - Build JDK: `JAVA_HOME` 指向 Zulu25；验证时使用 `D:\Code\.tools\gradle-home-java25` 复用已缓存的 Azul JDK8 toolchain
-- Manifest: `elytra.manifest.version = 2.9.0-beta-3`；`dependencies.gradle` 使用 `elytraModpackVersion.gtnh(...)` 解析 GTNH 模组版本
+- Manifest: `elytra.manifest.version = 2.9.2`；`dependencies.gradle` 使用 `elytraModpackVersion.gtnh(...)` 解析 GTNH 模组版本
 
 ## 已实现内容
 
@@ -63,8 +63,8 @@
 ### 构建产物
 | 文件 | 说明 |
 |------|------|
-| `build/libs/gtnhitemdocexporter-1.0.0.jar` | 放入 GTNH 客户端 `mods` 目录测试和发布的主 jar |
-| `build/libs/gtnhitemdocexporter-1.0.0-sources.jar` | 源码 jar，不用于客户端测试 |
+| `build/libs/gtnhitemdocexporter-1.0.1.jar` | 放入 GTNH 客户端 `mods` 目录测试和发布的主 jar |
+| `build/libs/gtnhitemdocexporter-1.0.1-sources.jar` | 源码 jar，不用于客户端测试 |
 
 ### 已观察到的导出样本
 | 来源目录 | 条目数 | 失败数 | 语言 | 说明 |
@@ -85,10 +85,10 @@
 - 暂无。
 
 ## 依赖
-- NotEnoughItems `2.8.130-GTNH`
+- NotEnoughItems `2.8.176-GTNH`
 - CraftTweaker `3.4.8` / MineTweaker3（运行时依赖，编译期通过反射调用 `MCItemStack`，避免离线缓存版本差异）
 - Minecraft Forge 1.7.10
-- GTNH 2.9.0-beta-3 环境
+- GTNH 2.9.2 环境
 
 ## 验证状态（2026-09-24）
 - 已按本地 `2.9.0-beta-3.json` 对齐两个版本声明。

@@ -2,14 +2,14 @@
 
 从正在运行的 **GT New Horizons** 客户端导出物品、流体和矿物字典索引，为查找资源和编写 CraftTweaker 脚本提供真实游戏数据。
 
-**模组版本：1.0.0 · 目标整合包：GTNH 2.9.0-beta-3 · 工作室：Andgatech**
+**模组版本：1.0.1 · 整合包：GTNH 2.9.2 · 工作室：Andgatech**
 
-[下载 JAR](https://github.com/HOMEFTW/GTNHItemDocExporter/releases) · [配套脚本编辑器](https://github.com/HOMEFTW/GTNHItemDocScriptBuilder) · [反馈问题](https://github.com/HOMEFTW/GTNHItemDocExporter/issues)
+[下载 v1.0.1](https://github.com/HOMEFTW/GTNHItemDocExporter/releases/tag/v1.0.1) · [配套脚本编辑器](https://github.com/HOMEFTW/GTNHItemDocScriptBuilder) · [反馈问题](https://github.com/HOMEFTW/GTNHItemDocExporter/issues)
 
 ## 快速开始
 
-1. 在 [Releases](https://github.com/HOMEFTW/GTNHItemDocExporter/releases) 下载面向 GTNH **2.9.0-beta-3** 的 `gtnhitemdocexporter-1.0.0.jar`。
-2. 将 JAR 放入对应客户端实例的 `mods` 文件夹。`-dev.jar` 和 `-sources.jar` 不用于正常游戏安装。
+1. 从 [v1.0.1](https://github.com/HOMEFTW/GTNHItemDocExporter/releases/tag/v1.0.1) 下载 `gtnhitemdocexporter-1.0.1.jar`。
+2. 将 JAR 放入 GTNH **2.9.2** 客户端实例的 `mods` 文件夹，并移除该实例中的旧版导出器 JAR。
 3. 启动客户端并进入世界。默认在 NEI 物品列表加载完成后自动导出一次。
 4. 在该实例的 `gtnh_item_doc_exporter` 文件夹查看结果。
 5. 启动 [GTNHItemDocScriptBuilder](https://github.com/HOMEFTW/GTNHItemDocScriptBuilder)，选择导出的 `item_index.json`，即可搜索资源并编写脚本。
@@ -59,13 +59,13 @@
 | 组件 | 本次基线 |
 | --- | --- |
 | Minecraft / Forge | `1.7.10` / `10.13.4.1614` |
-| GTNH | `2.9.0-beta-3` |
-| NotEnoughItems | `2.8.130-GTNH` |
+| GTNH | `2.9.2` |
+| NotEnoughItems | `2.8.176-GTNH` |
 | CraftTweaker | `3.4.8` |
 
 本模组在客户端导出数据，目标依赖版本由 GTNH manifest 解析。已完成构建、9 项单元测试，以及目标 NEI 的就绪字段和 CraftTweaker 物品表达式接口核验。
 
-**本次尚未在 beta3 客户端完成游戏内导出验证。** 实际使用时应确认三类索引有内容，并检查 `last_export.log` 中的失败统计。旧版本的导出样本不代表本次基线的运行结果。
+**GTNH 2.9.2 的游戏内导出尚未实测。** 实际使用时可检查三类索引和 `last_export.log` 中的失败统计。
 
 ## 从源码构建
 
